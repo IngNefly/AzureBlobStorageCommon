@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+
+    <!-- Package Information -->
+    <IsPackable>true</IsPackable>
+    <PackageId>AzureBlobStorageCommon</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Carlos Adrián Cervantes Durán</Authors>
+    <Description>Reusable Azure Blob Storage library for .NET applications.</Description>
+    <PackageTags>azure;blob;storage;cloud</PackageTags>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/IngNefly/AzureBlobStorageCommon</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/IngNefly/AzureBlobStorageCommon</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Storage.Blobs" Version="12.30.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
